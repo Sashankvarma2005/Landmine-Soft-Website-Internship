@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 6 10 18;
+    --card: 10 16 28;
+    --muted: 148 163 184;
+    --text: 226 232 240;
+    --border: 30 41 59;
+    --accent: 34 211 238;
+    --accent-2: 167 139 250;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply min-h-dvh bg-slate-950 text-slate-100 antialiased;
+    background-image:
+      radial-gradient(900px 500px at 20% 10%, rgba(34, 211, 238, 0.18), transparent 60%),
+      radial-gradient(800px 460px at 85% 15%, rgba(167, 139, 250, 0.18), transparent 60%),
+      radial-gradient(900px 520px at 50% 90%, rgba(34, 211, 238, 0.10), transparent 60%);
+  }
+
+  ::selection {
+    background: rgba(34, 211, 238, 0.25);
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-800/80 bg-slate-900/40 backdrop-blur;
+  }
+
+  .ring-focus {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition ring-focus;
+  }
+  .btn-primary {
+    @apply btn bg-cyan-300 text-slate-950 hover:bg-cyan-200;
+  }
+  .btn-ghost {
+    @apply btn border border-slate-800/80 bg-slate-900/30 hover:bg-slate-900/60;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-slate-800/90 bg-slate-950/40 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 ring-focus;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-slate-200;
+  }
+  .helper {
+    @apply mt-1 text-xs text-slate-400;
+  }
+  .error {
+    @apply mt-1 text-xs text-rose-300;
+  }
+}
