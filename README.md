@@ -49,6 +49,8 @@ Build for production:
 npm run build
 npm run preview
 ```
+## Deployement Link:
+https://landmine-soft-website-internship-hb.vercel.app/
 
 ## Notes
 - All contact/auth/apply flows are **UI only** (simulated submit states).
